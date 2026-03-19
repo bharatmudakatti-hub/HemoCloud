@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "106461827971",
+    "project_id": "hemocloud",
+    "storage_bucket": "hemocloud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:106461827971:android:06fe19976c0507852b5cb6",
+        "android_client_info": {
+          "package_name": "com.hemocloud.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "106461827971-24kfune6vo0cg3j5d2im3q845vis87vc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjJVjUsZ42ruMCYqFTSGcte0qyPbTB7mA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "106461827971-24kfune6vo0cg3j5d2im3q845vis87vc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
